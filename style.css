@@ -1,0 +1,204 @@
+* { /* Reset seluruh elemen */
+  padding: 0; /* Hilangkan padding default */
+  margin: 0; /* Hilangkan margin default */
+  box-sizing: border-box; /* Ukuran elemen termasuk padding & border */
+  font-family: "Poppins", sans-serif; /* Font global */
+}
+
+body { /* Style dasar halaman */
+  background-color: #f7f9fd; /* Warna background halaman */
+}
+
+.container { /* Container utama */
+  width: 90vw; /* Lebar relatif viewport */
+  max-width: 62.5em; /* Batas lebar maksimal */
+  position: relative; /* Acuan posisi elemen absolut di dalamnya */
+  margin: auto; /* Center horizontal */
+}
+
+.add-flashcard-con { /* Wrapper tombol tambah */
+  display: flex; /* Flexbox layout */
+  justify-content: flex-end; /* Tombol di kanan */
+  padding: 1.2em 1em; /* Spasi dalam */
+}
+button { /* Reset button */
+  border: none; /* Hilangkan border */
+  outline: none; /* Hilangkan outline */
+  cursor: pointer; /* Cursor pointer */
+}
+.add-flashcard-con button { /* Tombol add flashcard */
+  font-size: 1em; /* Ukuran teks */
+  background-color: #587ef4; /* Warna tombol */
+  color: #ffffff; /* Warna teks */
+  padding: 0.8em 1.2em; /* Spasi dalam tombol */
+  font-weight: 500; /* Ketebalan teks */
+  border-radius: 0.4em; /* Sudut membulat */
+}
+
+#card-con { /* Container list card */
+  margin-top: 1em; /* Jarak atas */
+}
+
+.question-container { /* Modal input pertanyaan */
+  width: 90vw; /* Lebar relatif */
+  max-width: 34em; /* Lebar maksimal */
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Susun vertikal */
+  justify-content: center; /* Tengah vertikal */
+  background-color: #ffffff; /* Background putih */
+  position: absolute; /* Posisi absolut */
+  transform: translate(-50%, -50%); /* Center horizontal & vertical */
+  top: 50%; /* Tengah vertikal */
+  left: 50%; /* Tengah horizontal */
+  padding: 3em 2em; /* Spasi dalam */
+  border-radius: 0.6em; /* Sudut membulat */
+  box-shadow: 0 1em 2em rgba(28, 0, 80, 0.1); /* Bayangan */
+}
+
+.question-container h2 { /* Judul modal */
+  font-size: 2.2em; /* Ukuran judul */
+  color: #363d55; /* Warna teks */
+  font-weight: 600; /* Tebal */
+  text-align: center; /* Rata tengah */
+  margin-bottom: 2em; /* Jarak bawah */
+}
+
+.wrapper { /* Wrapper input + icon */
+  display: grid; /* Grid layout */
+  grid-template-columns: 11fr 1fr; /* Input besar, icon kecil */
+  gap: 1em; /* Jarak antar kolom */
+  margin-bottom: 1em; /* Jarak bawah */
+}
+
+.error-con { /* Container error */
+  align-self: center; /* Tengah vertikal */
+}
+
+#error { /* Teks error */
+  color: #ff5353; /* Warna merah */
+  font-weight: 400; /* Normal */
+}
+
+.fa-xmark { /* Tombol close (X) */
+  font-size: 1.4em; /* Ukuran icon */
+  background-color: #587ef4; /* Background */
+  height: 1.8em; /* Tinggi */
+  width: 1.8em; /* Lebar */
+  display: grid; /* Grid */
+  place-items: center; /* Tengah horizontal & vertical */
+  color: #ffffff; /* Warna icon */
+  border-radius: 50%; /* Bulat */
+  cursor: pointer; /* Cursor pointer */
+  justify-self: flex-end; /* Rata kanan */
+}
+
+label { /* Label input */
+  color: #363d55; /* Warna teks */
+  font-weight: 600; /* Tebal */
+  margin-bottom: 0.3em; /* Jarak bawah */
+}
+textarea { /* Input teks */
+  width: 100%; /* Full width */
+  padding: 0.7em 0.5em; /* Spasi dalam */
+  border: 1px solid #d0d0d0; /* Border */
+  outline: none; /* Hilangkan outline */
+  color: #414a67; /* Warna teks */
+  border-radius: 0.3em; /* Sudut membulat */
+  resize: none; /* Nonaktif resize */
+}
+textarea:not(:last-child) { /* Textarea kecuali terakhir */
+  margin-bottom: 1.2em; /* Jarak bawah */
+}
+textarea:focus { /* Saat textarea aktif */
+  border-color: #363d55; /* Border lebih gelap */
+}
+#save-btn { /* Tombol simpan */
+  font-size: 1em; /* Ukuran teks */
+  background-color: #587ef4; /* Warna tombol */
+  color: #ffffff; /* Warna teks */
+  padding: 0.6em 0; /* Spasi vertikal */
+  border-radius: 0.3em; /* Sudut membulat */
+  font-weight: 600; /* Tebal */
+}
+
+.card-list-container { /* Grid card */
+  display: grid; /* Grid layout */
+  padding: 0.2em; /* Spasi dalam */
+  gap: 1.5em; /* Jarak antar card */
+  grid-template-columns: 1fr 1fr 1fr; /* 3 kolom */
+}
+
+.card { /* Card flashcard */
+  background-color: #ffffff; /* Background */
+  box-shadow: 0 0.4em 1.2em rgba(28, 0, 80, 0.08); /* Bayangan */
+  padding: 1.2em; /* Spasi dalam */
+  border-radius: 0.4em; /* Sudut membulat */
+}
+
+.question-div,
+.answer-div { /* Konten teks */
+  text-align: justify; /* Rata kiri-kanan */
+}
+
+.question-div { /* Pertanyaan */
+  margin-bottom: 0.5em; /* Jarak bawah */
+  font-weight: 500; /* Semi bold */
+  color: #363d55; /* Warna teks */
+}
+
+.answer-div { /* Jawaban */
+  margin-top: 1em; /* Jarak atas */
+  font-weight: 400; /* Normal */
+  color: #414a67; /* Warna teks */
+}
+
+.show-hide-btn { /* Tombol show/hide */
+  display: block; /* Block */
+  background-color: #587ef4; /* Warna tombol */
+  color: #ffffff; /* Warna teks */
+  text-decoration: none; /* Hilangkan underline */
+  text-align: center; /* Rata tengah */
+  padding: 0.6em 0; /* Spasi vertikal */
+  border-radius: 0.3em; /* Sudut membulat */
+}
+
+.buttons-con { /* Container tombol edit/delete */
+  display: flex; /* Flexbox */
+  justify-content: flex-end; /* Rata kanan */
+}
+
+.edit,
+.delete { /* Tombol icon */
+  background-color: transparent; /* Transparan */
+  padding: 0.5em; /* Spasi */
+  font-size: 1.2em; /* Ukuran icon */
+}
+
+.edit { /* Tombol edit */
+  color: #587ef4; /* Biru */
+}
+
+.delete { /* Tombol delete */
+  color: #ff5353; /* Merah */
+}
+
+.hide { /* Utility sembunyi */
+  display: none; /* Tidak ditampilkan */
+}
+
+@media screen and (max-width: 800px) { /* Tablet */
+  .card-list-container {
+    grid-template-columns: 1fr 1fr; /* 2 kolom */
+    gap: 0.8em; /* Jarak lebih kecil */
+  }
+}
+
+@media screen and (max-width: 450px) { /* Mobile */
+  body {
+    font-size: 14px; /* Perkecil font */
+  }
+  .card-list-container {
+    grid-template-columns: 1fr; /* 1 kolom */
+    gap: 1.2em; /* Jarak card */
+  }
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "id": "1765738354874",
+        "question": "Apa peran User Flow dalam proses desain?",
+        "answer": "Diagram yang memvisualisasikan serangkaian langkah yang harus dilakukan pengguna untuk mencapai suatu tujuan dalam aplikasi."
+    },
+    {
+        "id": "1765738420839",
+        "question": "Algoritma pencarian apa yang paling efisien untuk data yang sudah terurut?",
+        "answer": "Binary Search (O(log n))"
+    },
+    {
+        "id": "1765738447318",
+        "question": "Berapakah kompleksitas waktu terburuk (Worst-Case Time Complexity) dari Bubble Sort?",
+        "answer": "O(n^2)"
+    },
+    {
+        "id": "1765738500291",
+        "question": "Apa itu CORS dalam konteks keamanan web?",
+        "answer": "Mekanisme yang mengizinkan atau membatasi browser untuk memuat sumber daya dari domain\/origin yang berbeda."
+    },
+    {
+        "id": "1765738516762",
+        "question": "Apa itu DOM (Document Object Model)?",
+        "answer": "Antarmuka pemrograman untuk dokumen HTML yang memungkinkan program (seperti JavaScript) untuk mengubah struktur, gaya, dan konten dokumen."
+    },
+    {
+        "id": "1765738528625",
+        "question": "Apa tujuan utama Normalisasi dalam desain database?",
+        "answer": "Mengurangi redundansi data dan anomali data (penyisipan, pembaruan, penghapusan)."
+    },
+    {
+        "id": "1765738544752",
+        "question": "Apa itu Deadlock dalam transaksi database?",
+        "answer": "Situasi di mana dua atau lebih transaksi saling menunggu secara permanen untuk melepaskan kunci (lock) yang dipegang oleh yang lain."
+    },
+    {
+        "id": "1765738556898",
+        "question": "Apa tujuan utama dari Firewall?",
+        "answer": "Mengontrol\/memfilter lalu lintas jaringan masuk dan keluar berdasarkan aturan keamanan."
+    },
+    {
+        "id": "1765738566418",
+        "question": "Apa perbedaan mendasar antara Enkripsi dan Hashing?",
+        "answer": "Enkripsi bersifat dua arah (dapat di-dekripsi); Hashing bersifat satu arah (tidak dapat dikembalikan ke teks asli)."
+    },
+    {
+        "id": "1765738574417",
+        "question": "Bagaimana serangan SQL Injection terjadi?",
+        "answer": "Penyerang menyisipkan perintah SQL berbahaya ke dalam input data aplikasi yang kemudian dieksekusi oleh database."
+    },
+    {
+        "id": "1765738587376",
+        "question": "Mengapa HTTPS lebih aman daripada HTTP?",
+        "answer": "HTTPS menggunakan protokol SSL\/TLS untuk mengenkripsi komunikasi antara browser dan server."
+    },
+    {
+        "id": "1765738602896",
+        "question": "Apa tujuan utama Virtual Private Network (VPN)?",
+        "answer": "Menyediakan koneksi jaringan yang aman dan terenkripsi melalui jaringan publik."
+    },
+    {
+        "id": "1765738610586",
+        "question": "Apa itu Phishing?",
+        "answer": "Serangan rekayasa sosial di mana penyerang mengelabui target agar mengungkapkan informasi sensitif (misalnya, kata sandi) melalui komunikasi palsu."
+    },
+    {
+        "id": "1765738634535",
+        "question": "Apa tujuan dari Two-Factor Authentication (2FA)?",
+        "answer": "Menambahkan lapisan keamanan kedua di luar kata sandi (misalnya, kode OTP) untuk memverifikasi identitas pengguna."
+    },
+    {
+        "id": "1765738645225",
+        "question": "Dalam Unity, apa itu GameObject?",
+        "answer": "Wadah (container) untuk semua objek di Scene, di mana fungsionalitas ditambahkan melalui Component."
+    },
+    {
+        "id": "1765738656417",
+        "question": "Apa tujuan dari UV Mapping (Blender\/Unity)?",
+        "answer": "Memproyeksikan tekstur 2D ke permukaan model 3D."
+    },
+    {
+        "id": "1765738666302",
+        "question": "Apa itu Keyframe dalam animasi?",
+        "answer": "Bingkai di mana Anda secara eksplisit menentukan nilai properti, dan perangkat lunak melakukan interpolasi (tweening) di antaranya."
+    },
+    {
+        "id": "1765738676302",
+        "question": "Apa peran utama dari Mesh dalam pemodelan 3D?",
+        "answer": "Mendefinisikan bentuk geometris objek 3D menggunakan vertices, edges, dan faces."
+    },
+    {
+        "id": "1765738691617",
+        "question": "Apa peran dari Material dan Shader di Unity?",
+        "answer": "Material mendefinisikan properti permukaan (warna, tekstur); Shader adalah program yang menentukan bagaimana cahaya berinteraksi dengan permukaan."
+    },
+    {
+        "id": "1765738698258",
+        "question": "Dalam Unity, apa fungsi dari Rigidbody Component?",
+        "answer": "Mengaktifkan objek untuk dipengaruhi oleh fisika (gravitasi, tumbukan, gaya)."
+    },
+    {
+        "id": "1765738707539",
+        "question": "Apa yang dimaksud dengan Baking (Tekstur\/Pencahayaan) di Blender?",
+        "answer": "Proses menghitung efek pencahayaan atau bayangan yang kompleks dan menyimpannya ke dalam tekstur 2D untuk penggunaan real-time yang cepat."
+    },
+    {
+        "id": "1765738719796",
+        "question": "Jelaskan Hick&#039;s Law dalam desain UI\/UX.",
+        "answer": "Waktu yang dibutuhkan untuk membuat keputusan meningkat seiring bertambahnya jumlah pilihan dan kompleksitasnya."
+    },
+    {
+        "id": "1765738727653",
+        "question": "Apa manfaat utama dari penggunaan Design System (di Figma\/umum)?",
+        "answer": "Menjamin konsistensi visual, mempercepat desain, dan mempermudah Handoff ke developer."
+    },
+    {
+        "id": "1765738736527",
+        "question": "Apa kegunaan utama dari fitur Auto Layout di Figma?",
+        "answer": "Membuat container yang dapat beradaptasi secara otomatis terhadap perubahan ukuran konten di dalamnya."
+    }
+]
